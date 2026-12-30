@@ -72,10 +72,9 @@ def main() -> None:
     for doc in docs:
         fields = doc.get("fields", {})
         is_tester = fields.get("isTester", {}).get("booleanValue", False)
-        last_active = fields.get("lastActiveDate", {}).get("stringValue", "")
         fcm_token = fields.get("fcmToken", {}).get("stringValue", "")
 
-        if is_tester and last_active != today_baku and fcm_token:
+        if is_tester and fcm_token:
             try:
                 send_fcm_notification(
                     token=token,
