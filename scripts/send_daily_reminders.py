@@ -80,8 +80,8 @@ def main() -> None:
                 send_fcm_notification(
                     token=token,
                     fcm_token=fcm_token,
-                    title="Kiçik bir xatırlatma",
-                    body="Bu gün hələ tətbiqə girməmisən. Zəhmət olmasa daxil ol, 2-3 səhifəyə bax, çıx.",
+                    title="Təşəkkür edirik! 🎉",
+                    body="Russian Learning artıq Google Play-də hamıya açıqdır! Dəstəyinizə görə sağ olun.",
                 )
                 sent_count += 1
             except Exception as ex:
