@@ -1,9 +1,6 @@
 name: Daily Push Reminders
 
 on:
-  schedule:
-    # 16:00 UTC = 20:00 Bakı vaxtı (UTC+4)
-    - cron: "0 16 * * *"
   workflow_dispatch:
 
 jobs:
